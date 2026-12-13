@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<meta name="description" content="Nova Grid — Building a smarter, more connected world through human creativity, AI and future-focused innovation.">
+<title>Nova Grid | Building a Smarter Connected World</title>
+<style>
+:root{--bg:#06101d;--panel:#0b1b2d;--panel2:#10243a;--cyan:#5ce1e6;--blue:#668cff;--white:#f4f8ff;--muted:#a9bbce;--line:rgba(150,205,230,.16);--glow:0 0 40px rgba(72,220,230,.15)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 5%,#12314a 0,transparent 32%),radial-gradient(ellipse at 10% 35%,#10213b 0,transparent 35%),var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1160px,92%);margin:auto}.topbar{position:sticky;top:0;z-index:20;background:rgba(5,15,27,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.14em}.brandmark{width:36px;height:36px;border:1px solid var(--cyan);border-radius:11px;display:grid;place-items:center;color:var(--cyan);box-shadow:var(--glow);font-size:19px}.links{display:flex;gap:22px;align-items:center;color:#c5d5e5;font-size:13px}.links a:hover{color:var(--cyan)}.navright{display:flex;gap:10px;align-items:center}.lang,.menu{border:1px solid var(--line);background:#10243a;color:white;border-radius:999px;padding:8px 13px;cursor:pointer}.menu{display:none}.hero{min-height:690px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding:80px 0 70px;overflow:hidden}.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:800}.hero h1{font-size:clamp(42px,6vw,76px);line-height:1.04;letter-spacing:-.055em;margin:18px 0}.gradient{background:linear-gradient(100deg,#fff 5%,#73e8e9 52%,#7d9cff);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:18px;color:#b7c9dc;max-width:590px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:12px;font-weight:750;font-size:14px;border:1px solid var(--line);transition:.25s}.primary{background:linear-gradient(110deg,#55dce3,#7898ff);color:#04101c;border:0;box-shadow:0 10px 30px #51dce333}.btn:hover{transform:translateY(-3px);box-shadow:var(--glow)}.micro{font-size:12px;color:#8197ad}.visual{min-height:480px;position:relative;display:grid;place-items:center}.orb{width:min(390px,78vw);aspect-ratio:1;border-radius:50%;position:relative;background:radial-gradient(circle at 35% 28%,#8bf5ed 0,#237c9e 12%,#153d68 35%,#08172b 68%);box-shadow:inset -25px -20px 55px #020914,0 0 90px #38c9e52b;animation:float 7s ease-in-out infinite}.orb:before,.orb:after{content:"";position:absolute;inset:-8%;border:1px solid #6be8ec66;border-radius:50%;transform:rotate(-24deg) scaleY(.34)}.orb:after{transform:rotate(55deg) scaleY(.5);border-color:#8daaff66}.orbit{position:absolute;inset:8%;border:1px dashed #70dce866;border-radius:50%;transform:rotate(28deg) scaleY(.4);animation:spin 18s linear infinite}.node{position:absolute;width:12px;height:12px;border-radius:50%;background:#8ffcff;box-shadow:0 0 22px #62efff}.n1{top:13%;left:25%}.n2{right:8%;top:48%}.n3{bottom:13%;left:28%}.floatcard{position:absolute;background:#0c2035d9;border:1px solid #7bdce544;border-radius:14px;padding:12px 15px;backdrop-filter:blur(12px);box-shadow:var(--glow);font-size:12px;color:#d7e9f7}.floatcard b{display:block;color:var(--cyan);font-size:13px}.fc1{top:13%;right:0}.fc2{bottom:15%;left:0}.fc3{bottom:4%;right:4%}@keyframes float{50%{transform:translateY(-14px)}}@keyframes spin{to{transform:rotate(388deg) scaleY(.4)}}section{padding:90px 0;scroll-margin-top:80px}.section-head{max-width:720px;margin-bottom:36px}.section-head h2{font-size:clamp(30px,4vw,46px);line-height:1.12;letter-spacing:-.035em;margin:10px 0}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:25px;border:1px solid var(--line);border-radius:19px;background:linear-gradient(145deg,#10243aab,#081727d9);min-height:205px;transition:.25s}.card:hover{transform:translateY(-5px);border-color:#61dce677;box-shadow:var(--glow)}.icon{width:43px;height:43px;border-radius:13px;display:grid;place-items:center;background:#17394d;color:var(--cyan);font-size:21px;margin-bottom:17px}.card h3{margin:0 0 8px;font-size:18px}.card p{color:var(--muted);font-size:14px;margin:0}.split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.panel-art{min-height:360px;border:1px solid var(--line);border-radius:24px;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 45%,#1e7190 0,#123d60 20%,#0b1d34 52%,#07111f 78%);display:grid;place-items:center}.rings{width:220px;height:220px;border:1px solid #69e5e9aa;border-radius:50%;position:relative;box-shadow:0 0 55px #48dbe333,inset 0 0 35px #48dbe322}.rings:before,.rings:after{content:"";position:absolute;inset:20px;border:1px solid #779fff99;border-radius:50%;transform:rotateX(65deg) scale(1.6)}.rings:after{transform:rotateY(65deg) scale(1.5)}.core{position:absolute;inset:40%;border-radius:50%;background:#80f5ef;box-shadow:0 0 40px #80f5ef}.pillrow{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.pill{border:1px solid var(--line);padding:7px 11px;border-radius:999px;color:#b8d0e1;font-size:12px}.roadmap{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.step{border-left:2px solid var(--cyan);padding:5px 0 5px 18px}.step small{color:var(--cyan);letter-spacing:.13em;font-weight:800}.step h3{margin:8px 0}.step p{color:var(--muted);font-size:14px}.contact{background:linear-gradient(130deg,#102c43,#0a1728 70%);border:1px solid var(--line);border-radius:25px;padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:28px}.contact p{color:var(--muted)}.contact-list{display:grid;gap:12px}.contact-item{padding:13px 15px;border-radius:12px;background:#071626;border:1px solid var(--line);font-size:14px;overflow-wrap:anywhere}.contact-item span{display:block;color:var(--cyan);font-size:11px;letter-spacing:.12em;text-transform:uppercase}.contact-item a:hover{color:var(--cyan)}.footer{padding:28px 0;color:#8499ae;font-size:12px;border-top:1px solid var(--line)}.footerin{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.reveal{opacity:0;transform:translateY(20px);transition:.7s}.reveal.show{opacity:1;transform:none}.bn{display:none}body.bangla .en{display:none}body.bangla .bn{display:inline}body.bangla .bn.block{display:block}body.bangla .en.block{display:none}
+
+.dashboard{padding:34px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,#0d2238e8,#081727f2);box-shadow:var(--glow)}
+.dash-top{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap;margin-bottom:25px}
+.dash-top h3{font-size:25px;margin:5px 0}.dash-top p{color:var(--muted);margin:0;font-size:14px}
+.status{display:inline-flex;align-items:center;gap:8px;border:1px solid #5ce1e655;background:#123344;border-radius:999px;padding:7px 12px;color:#9af3e9;font-size:12px}
+.status:before{content:"";width:7px;height:7px;border-radius:50%;background:#65e6b5;box-shadow:0 0 12px #65e6b5}
+.dash-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:22px 0}
+.dash-stat{padding:18px;border:1px solid var(--line);border-radius:15px;background:#0b1b2dcc}
+.dash-stat span{display:block;color:var(--muted);font-size:12px}.dash-stat strong{display:block;font-size:23px;margin-top:5px;color:var(--white)}
+.dash-stat small{color:#83dfe2;font-size:11px}
+.dash-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:15px}
+.dash-box{padding:21px;border:1px solid var(--line);border-radius:16px;background:#0b1b2dcc}
+.dash-box h3{font-size:16px;margin:0 0 14px}
+.module-list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.module{padding:14px;border:1px solid var(--line);border-radius:12px;background:#10243a}
+.module b{display:block;font-size:13px;margin:5px 0}.module span{font-size:11px;color:var(--muted)}
+.module .icon{width:32px;height:32px;font-size:16px;margin:0}
+.activity{display:grid;gap:12px}.activity-item{border-left:2px solid var(--cyan);padding-left:12px}
+.activity-item b{display:block;font-size:13px}.activity-item span{font-size:11px;color:var(--muted)}
+.dash-note{margin-top:15px;padding:13px 15px;border-radius:12px;background:#102b3c;color:#b9dce7;font-size:12px}
+
+.auth-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:22px;align-items:stretch}
+.auth-intro,.auth-panel{border:1px solid var(--line);border-radius:20px;padding:26px;background:linear-gradient(145deg,#10243aab,#081727e8)}
+.auth-intro h3{font-size:25px;line-height:1.2;margin:10px 0}
+.auth-intro p{color:var(--muted);font-size:14px}
+.auth-points{display:grid;gap:10px;margin-top:20px}
+.auth-point{padding:11px 13px;border-radius:11px;background:#071626;border:1px solid var(--line);font-size:13px;color:#c9dce9}
+.auth-tabs{display:flex;gap:8px;margin-bottom:20px}
+.auth-tab{flex:1;border:1px solid var(--line);background:#10243a;color:#d7e8f4;padding:10px;border-radius:10px;cursor:pointer}
+.auth-tab.active{background:linear-gradient(110deg,#55dce3,#7898ff);color:#04101c;border:0;font-weight:800}
+.auth-form{display:grid;gap:12px}
+.auth-form label{font-size:12px;color:#b8cadb}
+.auth-form input{display:block;width:100%;margin-top:5px;padding:12px 13px;border-radius:10px;border:1px solid var(--line);background:#071626;color:white;font:inherit;outline:none}
+.auth-form input:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #5ce1e61c}
+.auth-submit{border:0;border-radius:10px;padding:13px;background:linear-gradient(110deg,#55dce3,#7898ff);color:#04101c;font-weight:800;cursor:pointer;margin-top:4px}
+.auth-message{display:none;padding:12px;border-radius:10px;background:#173247;border:1px solid #5ce1e655;color:#c9f4f2;font-size:12px}
+.auth-message.show{display:block}
+.auth-small{font-size:11px;color:#8197ad}
+@media(max-width:850px){.auth-wrap{grid-template-columns:1fr}}
+
+@media(max-width:850px){.dash-stats{grid-template-columns:repeat(2,1fr)}.dash-grid{grid-template-columns:1fr}}
+@media(max-width:540px){.dashboard{padding:18px}.module-list{grid-template-columns:1fr}.dash-stat strong{font-size:20px}}
+
+@media(max-width:850px){.links{display:none;position:absolute;top:76px;left:0;right:0;padding:20px 5%;background:#071626;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.hero{grid-template-columns:1fr;padding-top:55px;min-height:auto}.visual{min-height:390px}.grid{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}.contact{grid-template-columns:1fr}.roadmap{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.grid{grid-template-columns:1fr}.hero h1{font-size:47px}.visual{min-height:330px}.orb{width:270px}.floatcard{font-size:10px}.roadmap{grid-template-columns:1fr}section{padding:68px 0}.contact{padding:22px}.nav{height:68px}.links{top:68px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap nav">
+<a class="brand" href="#home"><span class="brandmark">N</span><span>NOVA GRID</span></a>
+<nav class="links" id="links"><a href="#dashboard"><span class="en">Dashboard</span><span class="bn">ড্যাশবোর্ড</span></a><a href="#account"><span class="en">Account</span><span class="bn">অ্যাকাউন্ট</span></a><a href="#about"><span class="en">About</span><span class="bn">পরিচিতি</span></a><a href="#vision"><span class="en">Vision</span><span class="bn">লক্ষ্য</span></a><a href="#fields"><span class="en">Focus Areas</span><span class="bn">কর্মক্ষেত্র</span></a><a href="#ecosystem"><span class="en">Ecosystem</span><span class="bn">ইকোসিস্টেম</span></a><a href="#roadmap"><span class="en">Roadmap</span><span class="bn">পরিকল্পনা</span></a><a href="#contact"><span class="en">Contact</span><span class="bn">যোগাযোগ</span></a></nav>
+<div class="navright"><button class="lang" id="lang" aria-label="Switch language">বাংলা</button><button class="menu" id="menu" aria-label="Open menu">☰</button></div>
+</div></header>
+<main>
+<section class="wrap hero" id="home">
+<div><div class="eyebrow">A FUTURE-FOCUSED TECHNOLOGY INITIATIVE</div>
+<h1><span class="en">Building a <span class="gradient">Smarter</span> Connected World.</span><span class="bn">গড়ে তুলছি <span class="gradient">স্মার্ট</span> সংযুক্ত পৃথিবী।</span></h1>
+<p class="lead"><span class="en">Where human creativity and artificial intelligence come together to explore ideas, develop solutions and make everyday life better.</span><span class="bn">যেখানে মানুষের সৃজনশীলতা ও কৃত্রিম বুদ্ধিমত্তা একসঙ্গে কাজ করে নতুন ধারণা, সমাধান ও উন্নত জীবনের সম্ভাবনা তৈরি করে।</span></p>
+<div class="actions"><a class="btn primary" href="#vision"><span class="en">Explore our vision ↗</span><span class="bn">আমাদের লক্ষ্য দেখুন ↗</span></a><a class="btn" href="#contact"><span class="en">Connect with us</span><span class="bn">যোগাযোগ করুন</span></a></div>
+<div class="micro">HUMAN + AI · RESEARCH · INNOVATION · CONNECTED ECOSYSTEM</div></div>
+<div class="visual" aria-label="Abstract futuristic digital globe illustration"><div class="orb"><div class="orbit"></div><i class="node n1"></i><i class="node n2"></i><i class="node n3"></i></div><div class="floatcard fc1"><b>GLOBAL NETWORK</b><span>Ideas without borders</span></div><div class="floatcard fc2"><b>HUMAN + AI</b><span>Working together</span></div><div class="floatcard fc3"><b>FUTURE / 01</b><span>Imagine · Build · Improve</span></div></div>
+</section>
+
+<section id="dashboard"><div class="wrap">
+<div class="section-head reveal"><div class="eyebrow">00 / NOVA GRID WORKSPACE</div>
+<h2><span class="en">Your platform starts <span class="gradient">here.</span></span><span class="bn">আপনার প্ল্যাটফর্মের <span class="gradient">শুরু এখানেই।</span></span></h2>
+<p class="en">A first look at the Nova Grid workspace: a central place for tools, projects, research and community features as they are developed.</p>
+<p class="bn">Nova Grid-এর প্রাথমিক ওয়ার্কস্পেস—টুল, প্রকল্প, গবেষণা ও কমিউনিটি ফিচার ধাপে ধাপে এখানে যুক্ত হবে।</p></div>
+<div class="dashboard reveal">
+<div class="dash-top"><div><div class="eyebrow">NOVA GRID / OVERVIEW</div><h3><span class="en">Platform Dashboard</span><span class="bn">প্ল্যাটফর্ম ড্যাশবোর্ড</span></h3><p><span class="en">A structured starting point for the connected ecosystem.</span><span class="bn">সংযুক্ত ইকোসিস্টেম গড়ার একটি গোছানো সূচনা।</span></p></div><span class="status"><span class="en">Foundation stage</span><span class="bn">প্রাথমিক পর্যায়</span></span></div>
+<div class="dash-stats">
+<div class="dash-stat"><span><span class="en">Platform status</span><span class="bn">প্ল্যাটফর্মের অবস্থা</span></span><strong>01</strong><small><span class="en">Foundation</span><span class="bn">ভিত্তি নির্মাণ</span></small></div>
+<div class="dash-stat"><span><span class="en">Core areas</span><span class="bn">মূল ক্ষেত্র</span></span><strong>06</strong><small><span class="en">Planned focus areas</span><span class="bn">পরিকল্পিত কর্মক্ষেত্র</span></small></div>
+<div class="dash-stat"><span><span class="en">Workspace</span><span class="bn">ওয়ার্কস্পেস</span></span><strong>01</strong><small><span class="en">Initial preview</span><span class="bn">প্রাথমিক সংস্করণ</span></small></div>
+<div class="dash-stat"><span><span class="en">Access</span><span class="bn">প্রবেশাধিকার</span></span><strong>Public</strong><small><span class="en">Website preview</span><span class="bn">ওয়েবসাইট প্রিভিউ</span></small></div>
+</div>
+<div class="dash-grid">
+<div class="dash-box"><h3><span class="en">Platform modules</span><span class="bn">প্ল্যাটফর্ম মডিউল</span></h3>
+<div class="module-list">
+<div class="module"><div class="icon">✧</div><b>AI Tools</b><span><span class="en">Planned · AI utilities and workflows</span><span class="bn">পরিকল্পিত · AI টুল ও কাজের ধারা</span></span></div>
+<div class="module"><div class="icon">◎</div><b>Community</b><span><span class="en">Planned · People and collaboration</span><span class="bn">পরিকল্পিত · মানুষ ও সহযোগিতা</span></span></div>
+<div class="module"><div class="icon">⌕</div><b>Research Hub</b><span><span class="en">Planned · Knowledge and ideas</span><span class="bn">পরিকল্পিত · জ্ঞান ও ধারণা</span></span></div>
+<div class="module"><div class="icon">✚</div><b>Healthcare AI</b><span><span class="en">Future exploration</span><span class="bn">ভবিষ্যৎ অনুসন্ধানের ক্ষেত্র</span></span></div>
+<div class="module"><div class="icon">⌘</div><b>Developer Hub</b><span><span class="en">Planned · Build and contribute</span><span class="bn">পরিকল্পিত · তৈরি ও অবদান</span></span></div>
+<div class="module"><div class="icon">↗</div><b>Projects</b><span><span class="en">Planned · Ideas into prototypes</span><span class="bn">পরিকল্পিত · ধারণা থেকে নমুনা</span></span></div>
+</div></div>
+<div class="dash-box"><h3><span class="en">Development roadmap</span><span class="bn">উন্নয়নের পরিকল্পনা</span></h3><div class="activity">
+<div class="activity-item"><b><span class="en">Step 1 — Website foundation</span><span class="bn">ধাপ ১ — ওয়েবসাইটের ভিত্তি</span></b><span><span class="en">Current starting point</span><span class="bn">বর্তমান সূচনা</span></span></div>
+<div class="activity-item"><b><span class="en">Step 2 — Dashboard UI</span><span class="bn">ধাপ ২ — ড্যাশবোর্ড</span></b><span><span class="en">Initial preview added</span><span class="bn">প্রাথমিক প্রিভিউ যুক্ত হয়েছে</span></span></div>
+<div class="activity-item"><b><span class="en">Step 3 — Login & registration</span><span class="bn">ধাপ ৩ — লগইন ও নিবন্ধন</span></b><span><span class="en">Next development stage</span><span class="bn">পরবর্তী উন্নয়ন ধাপ</span></span></div>
+<div class="activity-item"><b><span class="en">Step 4 — Connect real services</span><span class="bn">ধাপ ৪ — বাস্তব সেবা যুক্ত করা</span></b><span><span class="en">After secure account setup</span><span class="bn">নিরাপদ অ্যাকাউন্ট তৈরির পর</span></span></div>
+</div></div></div>
+<div class="dash-note"><span class="en">Note: This is currently a front-end dashboard preview. User accounts, saved data, AI integrations and private access are not active yet; they require secure backend services.</span><span class="bn">দ্রষ্টব্য: এটি আপাতত ড্যাশবোর্ডের ফ্রন্ট-এন্ড প্রিভিউ। ব্যবহারকারীর অ্যাকাউন্ট, তথ্য সংরক্ষণ, AI সংযোগ ও ব্যক্তিগত প্রবেশাধিকার এখনো চালু হয়নি—এসবের জন্য নিরাপদ ব্যাকএন্ড প্রয়োজন।</span></div>
+</div></div></section>
+
+<section id="about"><div class="wrap split"><div class="section-head reveal"><div class="eyebrow">01 / ABOUT NOVA GRID</div><h2><span class="en">Ideas today. <span class="gradient">Possibilities</span> tomorrow.</span><span class="bn">আজকের ধারণা, আগামী দিনের <span class="gradient">সম্ভাবনা</span>।</span></h2><p class="en">Nova Grid is a Bangladesh-based, founder-led technology initiative with a global outlook. We aim to explore how AI, connected systems and human collaboration can help solve meaningful problems. We are building our vision step by step.</p><p class="bn">Nova Grid বাংলাদেশভিত্তিক একটি প্রযুক্তি উদ্যোগ, যার দৃষ্টিভঙ্গি আন্তর্জাতিক। AI, সংযুক্ত প্রযুক্তি এবং মানুষের সম্মিলিত প্রচেষ্টার মাধ্যমে বাস্তব সমস্যার সমাধানের সম্ভাবনা অনুসন্ধান করাই আমাদের লক্ষ্য। আমরা ধাপে ধাপে আমাদের স্বপ্ন বাস্তবায়নের পথে এগোতে চাই।</p><div class="pillrow"><span class="pill">Bangladesh-based</span><span class="pill">Global outlook</span><span class="pill">Future-focused</span></div></div><div class="panel-art reveal"><div class="rings"><div class="core"></div></div></div></div></section>
+<section id="vision"><div class="wrap"><div class="section-head reveal"><div class="eyebrow">02 / OUR VISION</div><h2><span class="en">Technology that connects. Innovation that matters.</span><span class="bn">সংযোগের প্রযুক্তি, মানুষের কল্যাণে উদ্ভাবন।</span></h2><p class="en">Our long-term ambition is to help shape a smarter world where people, services, knowledge and intelligent tools can work together responsibly.</p><p class="bn">আমাদের দীর্ঘমেয়াদি স্বপ্ন এমন একটি স্মার্ট বিশ্ব গঠনে অবদান রাখা, যেখানে মানুষ, সেবা, জ্ঞান ও বুদ্ধিমান প্রযুক্তি দায়িত্বশীলভাবে একসঙ্গে কাজ করতে পারে।</p></div><div class="grid">
+<article class="card reveal"><div class="icon">◎</div><h3>Human + AI Collaboration</h3><p class="en">Combining human judgement, creativity and AI capabilities to support better decisions and useful outcomes.</p><p class="bn">মানুষের বিচারবুদ্ধি, সৃজনশীলতা ও AI-এর সক্ষমতাকে একত্র করে কার্যকর সমাধান তৈরি।</p></article>
+<article class="card reveal"><div class="icon">⌘</div><h3>Connected World Systems</h3><p class="en">Exploring connected digital experiences that make services and information easier to access.</p><p class="bn">তথ্য ও সেবা সহজে পাওয়ার জন্য সংযুক্ত ডিজিটাল ব্যবস্থার সম্ভাবনা অনুসন্ধান।</p></article>
+<article class="card reveal"><div class="icon">✧</div><h3>Inclusive Innovation</h3><p class="en">Looking for practical ways technology can create opportunities and improve everyday life.</p><p class="bn">প্রযুক্তির মাধ্যমে সুযোগ তৈরি ও দৈনন্দিন জীবন উন্নত করার বাস্তব উপায় খোঁজা।</p></article>
+</div></div></section>
+<section id="fields"><div class="wrap"><div class="section-head reveal"><div class="eyebrow">03 / AREAS OF INTEREST</div><h2><span class="en">Exploring the frontiers of tomorrow.</span><span class="bn">আগামীর প্রযুক্তির নতুন দিগন্ত অনুসন্ধান।</span></h2><p class="en">These are Nova Grid's areas of interest and intended exploration. Projects will develop progressively as resources, research and partnerships grow.</p><p class="bn">এগুলো Nova Grid-এর আগ্রহ ও ভবিষ্যৎ কাজের ক্ষেত্র। সম্পদ, গবেষণা ও সহযোগিতা বাড়ার সঙ্গে সঙ্গে প্রকল্পগুলো ধাপে ধাপে এগোবে।</p></div><div class="grid">
+<article class="card reveal"><div class="icon">◈</div><h3>Artificial Intelligence</h3><p class="en">AI assistants, intelligent workflows and responsible human-AI collaboration.</p><p class="bn">AI সহকারী, বুদ্ধিমান কাজের ধারা এবং দায়িত্বশীল মানব-AI সহযোগিতা।</p></article>
+<article class="card reveal"><div class="icon">⌬</div><h3>Research & Innovation</h3><p class="en">Learning, experimentation, emerging ideas and future-ready solutions.</p><p class="bn">শেখা, পরীক্ষা-নিরীক্ষা, নতুন ধারণা ও ভবিষ্যৎ উপযোগী সমাধান।</p></article>
+<article class="card reveal"><div class="icon">⌁</div><h3>Smart Technology</h3><p class="en">Automation, connected devices and systems designed around people.</p><p class="bn">অটোমেশন, সংযুক্ত ডিভাইস এবং মানুষের প্রয়োজনকেন্দ্রিক প্রযুক্তি।</p></article>
+<article class="card reveal"><div class="icon">✚</div><h3>Healthcare Technology</h3><p class="en">Exploring how digital tools and AI may support more accessible health information and services.</p><p class="bn">ডিজিটাল প্রযুক্তি ও AI কীভাবে স্বাস্থ্য-তথ্য এবং সেবাকে আরও সহজলভ্য করতে পারে, তা অনুসন্ধান।</p></article>
+<article class="card reveal"><div class="icon">⌂</div><h3>Smart World & Cities</h3><p class="en">Connected urban services, sustainability and technology-enabled communities.</p><p class="bn">সংযুক্ত নগরসেবা, টেকসই উন্নয়ন এবং প্রযুক্তিনির্ভর কমিউনিটি।</p></article>
+<article class="card reveal"><div class="icon">↗</div><h3>Digital Ecosystems</h3><p class="en">Ideas for linking people, businesses, tools and services in useful ways.</p><p class="bn">মানুষ, ব্যবসা, টুল ও সেবাকে কার্যকরভাবে যুক্ত করার ধারণা।</p></article>
+</div></div></section>
+<section id="ecosystem"><div class="wrap split"><div class="panel-art reveal"><div class="rings"><div class="core"></div></div></div><div class="section-head reveal"><div class="eyebrow">04 / THE NOVA GRID ECOSYSTEM</div><h2><span class="en">Many capabilities. <span class="gradient">One connected vision.</span></span><span class="bn">বহু সক্ষমতা, <span class="gradient">একটি সংযুক্ত স্বপ্ন।</span></span></h2><p class="en">We imagine an ecosystem in which people, AI tools, research, digital services and future ventures can connect and create shared value. This is a long-term direction, not a claim that every component is already operational.</p><p class="bn">আমরা এমন একটি ইকোসিস্টেমের স্বপ্ন দেখি, যেখানে মানুষ, AI টুল, গবেষণা, ডিজিটাল সেবা ও ভবিষ্যৎ উদ্যোগ একে অপরের সঙ্গে যুক্ত হয়ে সম্মিলিত মূল্য তৈরি করবে। এটি দীর্ঘমেয়াদি পরিকল্পনা—সবকিছু ইতিমধ্যে চালু আছে, এমন দাবি নয়।</p><div class="pillrow"><span class="pill">People</span><span class="pill">AI & Data</span><span class="pill">Research</span><span class="pill">Health</span><span class="pill">Smart Services</span></div></div></div></section>
+<section id="roadmap"><div class="wrap"><div class="section-head reveal"><div class="eyebrow">05 / OUR JOURNEY</div><h2><span class="en">Start focused. Grow with purpose.</span><span class="bn">ছোট পরিসরে শুরু, লক্ষ্য নিয়ে সামনে এগোনো।</span></h2><p class="en">A realistic path from a clear foundation to a collaborative technology ecosystem.</p><p class="bn">একটি সুস্পষ্ট ভিত্তি থেকে সহযোগিতামূলক প্রযুক্তি ইকোসিস্টেমের দিকে বাস্তবসম্মত অগ্রযাত্রা।</p></div><div class="roadmap">
+<div class="step reveal"><small>PHASE 01</small><h3>Build the Foundation</h3><p class="en">Establish the Nova Grid identity, share our vision, learn and identify practical first projects.</p><p class="bn">Nova Grid-এর পরিচয় তৈরি, লক্ষ্য প্রকাশ, শেখা এবং প্রথম বাস্তব প্রকল্প নির্ধারণ।</p></div>
+<div class="step reveal"><small>PHASE 02</small><h3>Prototype & Collaborate</h3><p class="en">Develop early concepts, test useful tools and connect with people who share the mission.</p><p class="bn">প্রাথমিক ধারণার নমুনা তৈরি, কার্যকর টুল পরীক্ষা এবং একই লক্ষ্যধারী মানুষের সঙ্গে যুক্ত হওয়া।</p></div>
+<div class="step reveal"><small>PHASE 03</small><h3>Expand the Ecosystem</h3><p class="en">Grow successful initiatives through responsible partnerships, research and continuous improvement.</p><p class="bn">দায়িত্বশীল অংশীদারত্ব, গবেষণা ও ধারাবাহিক উন্নয়নের মাধ্যমে সফল উদ্যোগ সম্প্রসারণ।</p></div>
+</div></div></section>
+
+<section id="account"><div class="wrap">
+<div class="section-head reveal"><div class="eyebrow">07 / MEMBER ACCESS</div>
+<h2><span class="en">Your Nova Grid account starts <span class="gradient">here.</span></span><span class="bn">আপনার Nova Grid অ্যাকাউন্টের <span class="gradient">শুরু এখানে।</span></span></h2>
+<p class="en">A first interface preview for future member access. Secure account creation and sign-in will be connected after the backend is configured.</p>
+<p class="bn">ভবিষ্যৎ সদস্য প্রবেশাধিকারের প্রাথমিক ইন্টারফেস। ব্যাকএন্ড প্রস্তুত হলে নিরাপদ অ্যাকাউন্ট তৈরি ও লগইন সংযুক্ত করা হবে।</p></div>
+<div class="auth-wrap reveal">
+<div class="auth-intro"><div class="eyebrow">WELCOME TO NOVA GRID</div>
+<h3><span class="en">One account. A connected digital workspace.</span><span class="bn">একটি অ্যাকাউন্ট, সংযুক্ত ডিজিটাল ওয়ার্কস্পেস।</span></h3>
+<p><span class="en">The planned member area will bring your profile, projects, research and platform tools together.</span><span class="bn">পরিকল্পিত সদস্য এলাকায় আপনার প্রোফাইল, প্রকল্প, গবেষণা ও প্ল্যাটফর্মের টুল এক জায়গায় যুক্ত হবে।</span></p>
+<div class="auth-points">
+<div class="auth-point">✧ <span class="en">Personal member profile</span><span class="bn">ব্যক্তিগত সদস্য প্রোফাইল</span></div>
+<div class="auth-point">⌘ <span class="en">Project and research workspace</span><span class="bn">প্রকল্প ও গবেষণার ওয়ার্কস্পেস</span></div>
+<div class="auth-point">◎ <span class="en">Community access (planned)</span><span class="bn">কমিউনিটি প্রবেশাধিকার (পরিকল্পিত)</span></div>
+</div></div>
+<div class="auth-panel">
+<div class="auth-tabs"><button class="auth-tab active" id="loginTab" type="button"><span class="en">Login</span><span class="bn">লগইন</span></button><button class="auth-tab" id="registerTab" type="button"><span class="en">Create account</span><span class="bn">অ্যাকাউন্ট তৈরি</span></button></div>
+<form class="auth-form" id="loginForm">
+<label><span class="en">Email address</span><span class="bn">ইমেইল ঠিকানা</span><input type="email" autocomplete="email" placeholder="you@example.com" required></label>
+<label><span class="en">Password</span><span class="bn">পাসওয়ার্ড</span><input type="password" autocomplete="current-password" placeholder="Enter your password" required></label>
+<button class="auth-submit" type="submit"><span class="en">Continue to Nova Grid</span><span class="bn">Nova Grid-এ প্রবেশ করুন</span></button>
+</form>
+<form class="auth-form" id="registerForm" hidden>
+<label><span class="en">Full name</span><span class="bn">পূর্ণ নাম</span><input type="text" autocomplete="name" placeholder="Your name" required></label>
+<label><span class="en">Email address</span><span class="bn">ইমেইল ঠিকানা</span><input type="email" autocomplete="email" placeholder="you@example.com" required></label>
+<label><span class="en">Create password</span><span class="bn">পাসওয়ার্ড তৈরি করুন</span><input type="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters" required></label>
+<button class="auth-submit" type="submit"><span class="en">Create account</span><span class="bn">অ্যাকাউন্ট তৈরি করুন</span></button>
+</form>
+<div class="auth-message" id="authMessage" role="status" aria-live="polite"></div>
+<p class="auth-small"><span class="en">Preview only: this form does not create accounts, authenticate users or save passwords. Do not enter a real password here. A secure backend is required before launch.</span><span class="bn">শুধু প্রিভিউ: এই ফর্ম এখনো অ্যাকাউন্ট তৈরি, ব্যবহারকারী যাচাই বা পাসওয়ার্ড সংরক্ষণ করে না। এখানে আসল পাসওয়ার্ড দেবেন না। চালুর আগে নিরাপদ ব্যাকএন্ড প্রয়োজন।</span></p>
+</div></div></div></section>
+
+<section id="contact"><div class="wrap"><div class="section-head reveal"><div class="eyebrow">06 / CONNECT WITH NOVA GRID</div><h2><span class="en">Have an idea? Let's connect.</span><span class="bn">আপনার কোনো ধারণা আছে? আমাদের সঙ্গে যুক্ত হোন।</span></h2><p class="en">For collaboration, questions or opportunities, contact the founder directly.</p><p class="bn">সহযোগিতা, প্রশ্ন বা সম্ভাবনার বিষয়ে প্রতিষ্ঠাতার সঙ্গে সরাসরি যোগাযোগ করুন।</p></div><div class="contact reveal"><div><div class="eyebrow">FOUNDER</div><h2 style="font-size:32px;margin:8px 0">Sakil Pk</h2><p>Founder, Nova Grid<br>Dhaka, Bangladesh</p><p class="en">Let's explore what we can build together.</p><p class="bn">চলুন, একসঙ্গে নতুন কিছু গড়ে তোলার সম্ভাবনা খুঁজি।</p><a class="btn primary" href="mailto:sakilpk120@gmail.com?subject=Connecting%20with%20Nova%20Grid">Email Nova Grid ↗</a></div><div class="contact-list">
+<div class="contact-item"><span>Email / Gmail</span><a href="mailto:sakilpk120@gmail.com">sakilpk120@gmail.com</a></div>
+<div class="contact-item"><span>WhatsApp</span><a href="https://wa.me/8801762216193" target="_blank" rel="noopener">+880 1762-216193</a></div>
+<div class="contact-item"><span>Contact</span><a href="tel:+8801762216193">+880 1762-216193</a></div>
+<div class="contact-item"><span>Facebook</span><a href="https://www.facebook.com/share/1HPesW462a/" target="_blank" rel="noopener">Visit Nova Grid / Founder Facebook ↗</a></div>
+<div class="contact-item"><span>Location</span>Dhaka, Bangladesh</div>
+</div></div></div></section>
+</main>
+<footer class="footer"><div class="wrap footerin"><span>© <span id="year"></span> NOVA GRID. All rights reserved.</span><span>Building a smarter connected world · Bangladesh</span></div></footer>
+<script>
+
+const loginTab=document.getElementById('loginTab'),registerTab=document.getElementById('registerTab');
+const loginForm=document.getElementById('loginForm'),registerForm=document.getElementById('registerForm');
+const authMessage=document.getElementById('authMessage');
+function showAuth(mode){
+ const isLogin=mode==='login';
+ loginForm.hidden=!isLogin;registerForm.hidden=isLogin;
+ loginTab.classList.toggle('active',isLogin);registerTab.classList.toggle('active',!isLogin);
+ authMessage.classList.remove('show');
+}
+loginTab.addEventListener('click',()=>showAuth('login'));
+registerTab.addEventListener('click',()=>showAuth('register'));
+function previewNotice(event){
+ event.preventDefault();
+ authMessage.textContent=document.body.classList.contains('bangla')
+ ? 'এটি এখনো ডেমো। বাস্তব অ্যাকাউন্ট চালু করতে নিরাপদ সার্ভার ও অথেন্টিকেশন সংযোগ করতে হবে। কোনো তথ্য সংরক্ষণ করা হয়নি।'
+ : 'This is a UI preview only. Secure server-side authentication must be connected before real accounts can be created. No information was saved.';
+ authMessage.classList.add('show');
+}
+loginForm.addEventListener('submit',previewNotice);
+registerForm.addEventListener('submit',previewNotice);
+
+const langBtn=document.getElementById('lang');langBtn.addEventListener('click',()=>{document.body.classList.toggle('bangla');const bn=document.body.classList.contains('bangla');langBtn.textContent=bn?'English':'বাংলা';document.documentElement.lang=bn?'bn':'en';});
+document.getElementById('menu').addEventListener('click',()=>document.getElementById('links').classList.toggle('open'));
+document.querySelectorAll('#links a').forEach(a=>a.addEventListener('click',()=>document.getElementById('links').classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>
