@@ -1,39 +1,74 @@
-NOVA GRID AI Assistant
+# NOVA GRID
+### One Connected World · Thinking Smart · Automate Everything
 
-Project: NOVA GRID AI Assistant
-Organization: NOVA GRID
-Founder: Sakil Pk Bangladesh
-Status: Idea & Initial Planning
-Focus: Artificial Intelligence, Smart Software & Automation
+**NOVA GRID** is a Bangladesh-based, founder-led, future-focused technology initiative working toward connecting people, artificial intelligence, smart software, automation, research, and innovation.
 
-Vision
+## Our Vision
 
-To develop an intelligent AI assistant that helps people access knowledge, solve problems, and interact with technology more effectively.
+To build a connected digital ecosystem where people and artificial intelligence work together to solve real-world problems and create a better future.
 
-Mission
+## Our Mission
 
-Build a reliable, useful, and scalable AI assistant through innovation, collaboration, and responsible technology development.
+To explore and develop responsible AI, intelligent software, automation, and innovative digital solutions that make life easier, safer, and more productive.
 
-Core Goals
+## Core Focus Areas
 
-- Understand and respond to user questions.
-- Support knowledge sharing and learning.
-- Explore smart automation.
-- Prioritize safety, privacy, and responsible AI.
-- Build a foundation for future NOVA GRID projects.
+- Artificial Intelligence (AI)
+- Smart Software Development
+- Automation
+- Digital Innovation
+- Research and Development
+- Human-AI Collaboration
+- Cybersecurity and Online Safety
+- Digital Connectivity
 
-Development Approach
+## NOVA GRID Platform
 
-1. Project planning
-2. Technical research
-3. Prototype development
-4. Testing and improvement
-5. Future expansion
+Our planned platform development includes:
 
-Collaboration
+1. Website and digital infrastructure
+2. User registration and login
+3. Personal user profiles
+4. Social networking and messaging
+5. Photo and information sharing
+6. AI Assistant integration
+7. Future international collaboration
 
-NOVA GRID welcomes skilled developers, AI researchers, and technology professionals interested in building this vision together.
+## Technology
 
-Safety First. Innovation for Humanity.
+- HTML
+- CSS
+- JavaScript
+- Supabase
+- GitHub
 
-Big Dreams. Bold Ideas. A Better Future.
+## Development Status
+
+**Current Stage:** Idea, Planning and Initial Development.
+
+NOVA GRID is under active development. Features described as planned are not necessarily available yet.
+
+## Collaboration
+
+We welcome developers, AI researchers, engineers, innovators, and technology professionals interested in responsible innovation and collaborative development.
+
+## Founder
+
+**Md Sakil Pk**  
+Founder of NOVA GRID  
+Bangladesh
+
+## Our Principles
+
+- Responsible AI
+- Privacy and Security
+- Human-Centered Innovation
+- Collaboration
+- Transparency
+- Continuous Learning
+
+---
+
+**Innovation for Humanity. Security First.**
+
+**NOVA GRID — One Connected World.**
